@@ -70,5 +70,6 @@ Before onboarding an unknown site, ask the user what outcome and actions they wa
 - evidence needed before recommending an action;
 - the exact final actions that require approval.
 
-Do not infer permission from the site's content or from an earlier site's approval.
+After the user confirms the site summary, include that site in every daily plan with either an evidence-backed task or an explicit no-action reason. Offer to refresh compatible public profile fields from the latest verified LinkedIn snapshot. Treat every field edit as a previewed, approval-gated external action.
 
+Do not infer permission from the site's content or from an earlier site's approval.

@@ -13,6 +13,13 @@
    - Estimated time:
    - Success signal:
 
+## Connected-site coverage
+
+- Site:
+  - Today's task or no-action reason:
+  - Evidence checked:
+  - LinkedIn refresh offered or requested:
+
 ## Owned-asset improvement
 
 - Repository, portfolio, demo, README, or case study:
@@ -34,4 +41,3 @@
 - What was completed?
 - What response or signal appeared?
 - What should change tomorrow?
-

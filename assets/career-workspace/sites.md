@@ -11,7 +11,9 @@ Add one block per user-approved site.
 - Allowed research actions:
 - Allowed draft types:
 - Actions requiring approval:
+- Include in daily plan: yes
+- Update from latest LinkedIn data: ask each time / allowed / not allowed
+- LinkedIn-compatible fields:
 - User exclusions:
 - Last verified:
 - Verification notes:
-
