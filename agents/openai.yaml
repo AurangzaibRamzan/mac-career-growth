@@ -1,0 +1,5 @@
+interface:
+  display_name: "Mac Career Growth"
+  short_description: "Plan and grow a professional presence safely"
+  default_prompt: "Use $mac-career-growth to review my professional profiles and create today’s career-growth plan using only Mac UI control."
+
